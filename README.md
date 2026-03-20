@@ -24,3 +24,16 @@ Para completar este desafio, os seguintes comandos foram inseridos no terminal:
    ```bash
    mkdir LabDotnet
    cd LabDotnet
+
+2. **Criação da Aplicação**
+   ```bash
+   dotnet new console -n OlaMundo
+
+3. **Navegação e Verificação**
+   ```bash
+   cd OlaMundo
+   dir
+
+4. **Execução do Código**
+   ```bash
+   dotnet run
