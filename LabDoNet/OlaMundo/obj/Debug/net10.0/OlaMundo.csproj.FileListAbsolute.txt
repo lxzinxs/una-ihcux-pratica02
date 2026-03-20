@@ -1,0 +1,14 @@
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\bin\Debug\net10.0\OlaMundo.exe
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\bin\Debug\net10.0\OlaMundo.deps.json
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\bin\Debug\net10.0\OlaMundo.runtimeconfig.json
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\bin\Debug\net10.0\OlaMundo.dll
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\bin\Debug\net10.0\OlaMundo.pdb
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.AssemblyInfoInputs.cache
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.AssemblyInfo.cs
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.csproj.CoreCompileInputs.cache
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.dll
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\refint\OlaMundo.dll
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.pdb
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\OlaMundo.genruntimeconfig.cache
+C:\Users\lucas\Documents\Una-1-semestre\Daniel - interacao humana e computador ux\LabDoNet\OlaMundo\obj\Debug\net10.0\ref\OlaMundo.dll
